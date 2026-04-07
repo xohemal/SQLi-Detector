@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "sqli-detector"
+version = "1.0.0"
+description = "Standalone CLI tool to detect SQL injection in web application parameters"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "requests>=2.31.0",
+    "urllib3>=2.0.0",
+]
+
+[project.scripts]
+sqli-detect = "sqli_detector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["sqli_detector*"]

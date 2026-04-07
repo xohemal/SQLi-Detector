@@ -1,0 +1,12 @@
+# .gitignore for sqli-detector
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+*.sarif
+report.json
